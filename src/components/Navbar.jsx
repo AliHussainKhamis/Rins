@@ -116,9 +116,17 @@ const NavBar = () => {
             <a
               href="/"
               aria-label={t("nav.home")}
-              className="flex-center size-14 shrink-0 overflow-hidden sm:size-[4.5rem] rounded-full transition-transform duration-300 hover:scale-105"
+              className="flex shrink-0 flex-col items-center gap-0.5 transition-transform duration-300 hover:scale-105"
             >
-              <img src="/img/logo-rins.png" alt="RINS" className="size-full object-cover" />
+              <span className="size-10 overflow-hidden rounded-full sm:size-11">
+                <img src="/img/logo-rins.png" alt="" className="size-full object-cover" />
+              </span>
+              <span
+                dir="ltr"
+                className="font-zentry text-sm font-bold lowercase leading-none tracking-wide text-lime-300 drop-shadow-[0_1px_2px_rgba(0,0,0,0.6)] sm:text-sm"
+              >
+                rins
+              </span>
             </a>
           </div>
 
