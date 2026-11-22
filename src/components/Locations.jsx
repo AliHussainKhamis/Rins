@@ -307,7 +307,7 @@ const Locations = () => {
   <section id="locations" className="w-screen overflow-hidden pb-32 pt-8">
     <div className="container mx-auto flex flex-col items-center gap-16 px-5 sm:px-10 lg:flex-row lg:gap-10">
       <div className="flex flex-1 flex-col items-center gap-6 text-center lg:items-start lg:text-start">
-        <p className="font-general text-sm uppercase text-lime-300 md:text-[10px]">
+        <p className="font-general text-sm font-semibold uppercase tracking-[0.2em] text-lime-300 md:text-base lg:text-lg xl:text-xl">
           {t("locations.eyebrow")}
         </p>
 

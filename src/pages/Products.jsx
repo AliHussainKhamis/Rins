@@ -13,12 +13,15 @@ import { useLanguage } from "../utils/i18n";
 import { getProductRating } from "../utils/reviews";
 import { whatsappLink } from "../utils/whatsapp";
 
-// Product list; add photo paths to `images` (e.g. "/img/products/black-1.jpg"), the first one is the card cover.
+// Product list; add photo paths to `images` (e.g. "/img/products/black-pack.png"), the first one is the card cover.
 // Names and descriptions live in utils/translations.js under products.items.<id>
 const products = [
-  { id: "black", price: "1.99", images: ["/img/products/black-1.jpg"] },
-  { id: "blue", price: "1.99", images: ["/img/products/blue-1.jpg"] },
+  { id: "black", price: "1.99", images: ["/img/products/black-pack.png"] },
+  { id: "blue", price: "1.99", images: ["/img/products/blue-pack.png"] },
 ];
+
+// The packaging shots sit on a light grey studio backdrop; fill around them with the same grey
+const slideBackground = (src) => (src?.includes("-pack.") ? "bg-[#d5d5d5]" : "");
 
 // Adds the translated name, description, pack size and price to a product
 const useProductText = (product) => {
@@ -90,7 +93,7 @@ const ProductGallery = ({ product, onClose }) => {
           className="flex aspect-square snap-x snap-mandatory overflow-x-auto bg-lime-300 sm:aspect-[4/3]"
         >
           {slides.map((src, i) => (
-            <div key={i} className="flex-center w-full shrink-0 snap-center">
+            <div key={i} className={`flex-center w-full shrink-0 snap-center ${slideBackground(src)}`}>
               {src ? (
                 <img
                   src={src}
@@ -161,7 +164,7 @@ const ProductCard = ({ product, onOpen }) => {
     <button
       onClick={onOpen}
       aria-label={t("products.viewPhotosLabel", { name })}
-      className="flex-center group relative h-72 bg-lime-300"
+      className="flex-center group relative aspect-[5/4] overflow-hidden bg-lime-300"
     >
       {product.images.length ? (
         <img

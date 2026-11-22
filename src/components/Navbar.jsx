@@ -55,33 +55,12 @@ const LanguageToggle = () => {
 const NavBar = () => {
   const { t } = useLanguage();
 
-  // State for toggling audio and visual indicator
-  const [isAudioPlaying, setIsAudioPlaying] = useState(false);
-  const [isIndicatorActive, setIsIndicatorActive] = useState(false);
-
-  // Refs for audio and navigation container
-  const audioElementRef = useRef(null);
   const navContainerRef = useRef(null);
 
   const { y: currentScrollY } = useWindowScroll();
   const [isNavVisible, setIsNavVisible] = useState(true);
   const [lastScrollY, setLastScrollY] = useState(0);
   const [isMenuOpen, setIsMenuOpen] = useState(false);
-
-  // Toggle audio and visual indicator
-  const toggleAudioIndicator = () => {
-    setIsAudioPlaying((prev) => !prev);
-    setIsIndicatorActive((prev) => !prev);
-  };
-
-  // Manage audio playback
-  useEffect(() => {
-    if (isAudioPlaying) {
-      audioElementRef.current.play();
-    } else {
-      audioElementRef.current.pause();
-    }
-  }, [isAudioPlaying]);
 
   useEffect(() => {
     if (currentScrollY === 0 || currentScrollY < lastScrollY) {
@@ -130,7 +109,7 @@ const NavBar = () => {
             </a>
           </div>
 
-          {/* Navigation Links and Audio Button */}
+          {/* Navigation links and language switch */}
           <div className="floating-nav flex h-full items-center px-3 py-3 md:px-6">
             <div className="hidden md:block">
               {navItems.map((item) => (
@@ -148,36 +127,12 @@ const NavBar = () => {
               <LanguageToggle />
             </div>
 
-            <button
-              onClick={toggleAudioIndicator}
-              aria-label={t("nav.sound")}
-              className="ms-1 flex h-10 items-center gap-0.5 px-3 md:ms-3"
-            >
-              <audio
-                ref={audioElementRef}
-                className="hidden"
-                src="/audio/loop.mp3"
-                loop
-              />
-              {[1, 2, 3, 4].map((bar) => (
-                <div
-                  key={bar}
-                  className={clsx("indicator-line", {
-                    active: isIndicatorActive,
-                  })}
-                  style={{
-                    animationDelay: `${bar * 0.1}s`,
-                  }}
-                />
-              ))}
-            </button>
-
             {/* Phones: the links live in a drop-down panel instead */}
             <button
               onClick={() => setIsMenuOpen((open) => !open)}
               aria-label={t(isMenuOpen ? "nav.closeMenu" : "nav.openMenu")}
               aria-expanded={isMenuOpen}
-              className="flex-center size-10 rounded-full bg-lime-300 text-lg text-navy-900 md:hidden"
+              className="flex-center ms-3 size-10 rounded-full bg-lime-300 text-lg text-navy-900 md:hidden"
             >
               {isMenuOpen ? <FaTimes /> : <FaBars />}
             </button>

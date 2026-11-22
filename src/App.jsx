@@ -3,7 +3,6 @@ import Locations from "./components/Locations";
 import Hero from "./components/Hero";
 import NavBar from "./components/Navbar";
 import Features from "./components/Features";
-import Story from "./components/Story";
 import Reviews from "./components/Reviews";
 import Contact from "./components/Contact";
 import Footer from "./components/Footer";
@@ -27,7 +26,6 @@ function App() {
           <About />
           <Locations />
           <Features />
-          <Story />
           <Reviews limit={3} className="bg-navy-900" />
           <Contact />
         </>

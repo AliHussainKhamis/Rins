@@ -59,7 +59,7 @@ const ReviewCard = ({ review, isActive }) => {
       )}
 
       <FaQuoteLeft className="text-4xl text-lime-300 rtl:-scale-x-100" />
-      <StarRating rating={review.rating} className="text-lg" />
+      {review.rating && <StarRating rating={review.rating} className="text-lg" />}
 
       {review.photo && (
         <img

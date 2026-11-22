@@ -11,10 +11,18 @@ export const translations = {
       language: "Switch language",
       openMenu: "Open menu",
       closeMenu: "Close menu",
-      sound: "Play or pause music",
     },
     hero: {
       heading: "TR<b>A</b>VEL HYGIENE",
+      title: "Have you ever seen the world's smallest bidet?",
+      button: "Shop now",
+      alt: "A hand slipping the blue RINS cap into a jeans pocket",
+    },
+    reel: {
+      label: "Rins video reel",
+      previous: "Previous video",
+      next: "Next video",
+      follow: "Follow",
     },
     about: {
       eyebrow: "Welcome to Rins",
@@ -53,11 +61,12 @@ export const translations = {
       body: "RINS is available at all Alosra branches across Bahrain. Pick up your travel hygiene essentials at your nearest store.",
       button: "Find a branch",
       availableAt: "Available at",
+      mapTitle: "Map of Alosra branches in Bahrain",
     },
     features: {
-      intro: "Built for the way you travel",
+      intro: "Made for life on the move",
       subtitle:
-        "Every RINS product is designed to keep you clean, confident and comfortable on flights, road trips and everywhere in between.",
+        "Reliable, instant, neat and smart: RINS keeps you fresh and confident on every flight, road trip and stop in between.",
       pocketTitle: "p<b>o</b>cket bidet",
       pocketSteps: "How to use: 1 fill the bottle, 2 attach the cap, 3 squeeze and rinse",
       pocketText:
@@ -89,7 +98,7 @@ export const translations = {
     },
     reviews: {
       eyebrow: "From our customers",
-      title: "What tr<b>a</b>vellers <br /> are s<b>a</b>ying",
+      title: "What our cust<b>o</b>mers <br /> are s<b>a</b>ying",
       previous: "Previous review",
       next: "Next review",
       goTo: "Show review {number}",
@@ -140,10 +149,10 @@ export const translations = {
       next: "Next photo",
       askButton: "Ask on WhatsApp",
       askAbout: "Hi RINS, I'd like to ask about the {name} ({pack}).",
-      askTitle: "Ask us <b>a</b>nything",
+      askTitle: "Get in t<b>o</b>uch",
       askText: "Type your question and we'll continue the chat on WhatsApp.",
       askPlaceholder: "e.g. Which products are best for a long-haul flight?",
-      send: "Send on WhatsApp",
+      send: "WhatsApp us",
       greeting: "Hi RINS, {question}",
       defaultQuestion: "Hi RINS, I have a question about your products.",
       chatLabel: "Chat with Rins on WhatsApp",
@@ -160,10 +169,18 @@ export const translations = {
       language: "تغيير اللغة",
       openMenu: "فتح القائمة",
       closeMenu: "إغلاق القائمة",
-      sound: "تشغيل الموسيقى أو إيقافها",
     },
     hero: {
       heading: "نظافة السفر",
+      title: "عمرك شفت أصغر شطّاف في العالم؟",
+      button: "تسوّق الآن",
+      alt: "يد تضع غطاء رنس الأزرق في جيب بنطال جينز",
+    },
+    reel: {
+      label: "مقاطع فيديو رنس",
+      previous: "المقطع السابق",
+      next: "المقطع التالي",
+      follow: "متابعة",
     },
     about: {
       eyebrow: "أهلاً بك في رنس",
@@ -202,11 +219,12 @@ export const translations = {
       body: "رنس متوفر في جميع فروع الأسرة في أنحاء البحرين. احصل على مستلزمات نظافة السفر من أقرب متجر إليك.",
       button: "ابحث عن فرع",
       availableAt: "متوفر لدى",
+      mapTitle: "خريطة فروع الأسرة في البحرين",
     },
     features: {
-      intro: "صُمّمت لطريقة سفرك",
+      intro: "صُمّم لحياة التنقّل",
       subtitle:
-        "كل منتج من رنس مصمّم ليمنحك النظافة والثقة والراحة في الرحلات الجوية والبرية وفي كل مكان بينهما.",
+        "موثوق، فوري، مرتّب وذكي: رنس يبقيك منتعشاً وواثقاً في كل رحلة جوية أو برية وفي كل محطة بينهما.",
       pocketTitle: "شطّاف الجيب",
       pocketSteps: "طريقة الاستخدام: ١ املأ القارورة، ٢ ركّب الغطاء، ٣ اضغط واشطف",
       pocketText:
@@ -237,7 +255,7 @@ export const translations = {
     },
     reviews: {
       eyebrow: "من عملائنا",
-      title: "ماذا يقول <br /> المسافرون",
+      title: "ماذا يقول <br /> عملاؤنا",
       previous: "التقييم السابق",
       next: "التقييم التالي",
       goTo: "عرض التقييم {number}",
@@ -287,10 +305,10 @@ export const translations = {
       next: "الصورة التالية",
       askButton: "اسأل عبر واتساب",
       askAbout: "مرحباً رنس، أود الاستفسار عن {name} ({pack}).",
-      askTitle: "اسألنا أي شيء",
+      askTitle: "تواصل معنا",
       askText: "اكتب سؤالك وسنكمل المحادثة معك عبر واتساب.",
       askPlaceholder: "مثال: ما أفضل المنتجات لرحلة طيران طويلة؟",
-      send: "أرسل عبر واتساب",
+      send: "راسلنا على واتساب",
       greeting: "مرحباً رنس، {question}",
       defaultQuestion: "مرحباً رنس، لدي سؤال عن منتجاتكم.",
       chatLabel: "تحدث مع رنس عبر واتساب",

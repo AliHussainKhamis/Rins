@@ -1,23 +1,12 @@
 import { FaInstagram } from "react-icons/fa";
-import { SiGmail } from "react-icons/si";
+import { FiMail } from "react-icons/fi";
 
 import { useLanguage } from "../utils/i18n";
 
-// Each link gets its brand colours: Gmail red on white, Instagram's gradient
+// Plain black icons (a generic envelope for email rather than the Gmail logo)
 const socialLinks = [
-  {
-    key: "email",
-    href: "mailto:rinstravelbh@gmail.com",
-    icon: <SiGmail />,
-    className: "bg-white text-[#EA4335]",
-  },
-  {
-    key: "instagram",
-    href: "https://www.instagram.com/rins.travel/",
-    icon: <FaInstagram />,
-    className:
-      "bg-gradient-to-tr from-[#FEDA75] via-[#D62976] to-[#4F5BD5] text-white",
-  },
+  { key: "email", href: "mailto:rinstravelbh@gmail.com", icon: <FiMail /> },
+  { key: "instagram", href: "https://www.instagram.com/rins.travel/", icon: <FaInstagram /> },
 ];
 
 const Footer = () => {
@@ -38,7 +27,7 @@ const Footer = () => {
               target={link.href.startsWith("http") ? "_blank" : undefined}
               rel="noopener noreferrer"
               aria-label={t(`footer.${link.key}`)}
-              className={`flex-center size-10 rounded-full text-xl shadow-md shadow-navy-700/20 transition-transform duration-300 hover:scale-110 ${link.className}`}
+              className="flex-center size-10 rounded-full text-2xl text-black transition-[transform,background-color] duration-300 hover:scale-110 hover:bg-black/10"
             >
               {link.icon}
             </a>

@@ -124,7 +124,7 @@ export const BentoCard = ({
 };
 
 const Features = () => {
-  const { t } = useLanguage();
+  const { t, lang } = useLanguage();
 
   return (
   <section className="bg-navy-900 pb-52">
@@ -214,7 +214,15 @@ const Features = () => {
         </BentoTilt>
 
         <BentoTilt className="bento-tilt_2 h-64 md:h-96">
-          <Media className="size-full" />
+          {/* Live map of every Alosra branch in Bahrain, where RINS is sold */}
+          <iframe
+            title={t("locations.mapTitle")}
+            src={`https://maps.google.com/maps?q=Alosra+Supermarket+Bahrain&hl=${lang}&output=embed`}
+            loading="lazy"
+            referrerPolicy="no-referrer-when-downgrade"
+            allowFullScreen
+            className="size-full border-0"
+          />
         </BentoTilt>
       </div>
     </div>
