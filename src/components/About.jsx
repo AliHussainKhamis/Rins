@@ -1,50 +1,28 @@
-import gsap from "gsap";
-import { useGSAP } from "@gsap/react";
-import { ScrollTrigger } from "gsap/all";
-import { useRef } from "react";
-
-import PhoneReel from "./PhoneReel";
-
-gsap.registerPlugin(ScrollTrigger);
-
-// Reel clips in play order (vertical 9:16 videos fit the phone screen best)
-const REEL_VIDEOS = [
-  "videos/Video_1.mp4",
-  "videos/Video_2.mp4",
-  "videos/english-story.mp4",
-];
+import AnimatedTitle from "./AnimatedTitle";
+import Button from "./Button";
+import { useLanguage } from "../utils/i18n";
 
 const About = () => {
-  const sectionRef = useRef(null);
-
-  // The phone rises into place once as they come into view; nothing is pinned
-  useGSAP(
-    () => {
-      const reveal = { trigger: ".about-reel", start: "top 80%", once: true };
-      gsap.from(".about-phone", { y: 80, opacity: 0, duration: 1, ease: "power3.out", scrollTrigger: reveal });
-    },
-    { scope: sectionRef }
-  );
+  const { t } = useLanguage();
 
   return (
-    <div id="about" ref={sectionRef} className="relative w-screen overflow-hidden">
-      <div className="about-reel relative flex justify-center px-4 py-12 md:pt-16">
-        {/* Soft brand glow behind the phone */}
-        <span
-          aria-hidden="true"
-          className="pointer-events-none absolute left-1/2 top-1/2 size-[40rem] -translate-x-1/2 -translate-y-1/2 rounded-full bg-[radial-gradient(circle,rgba(164,228,0,0.16),transparent_60%)]"
+    <section id="about" className="relative flex w-screen flex-col items-center overflow-hidden px-4 pb-12 pt-12 text-center">
+      <div className="w-full max-w-6xl">
+        <AnimatedTitle
+          title={t("about.title")}
+          containerClass="!px-0 !text-[9vw] !text-white text-center sm:!text-7xl md:!text-[6rem]"
         />
-
-        <div className="about-phone relative">
-          <PhoneReel
-            videos={REEL_VIDEOS}
-            sizeClass="h-[min(74dvh,640px)] md:h-[min(82dvh,780px)]"
-          />
-        </div>
+      </div>
+      <div className="mt-8">
+        <Button
+          title={t("hero.button")}
+          href="/products"
+          containerClass="!px-10 !py-4"
+        />
       </div>
 
-      <span className="mx-auto mb-12 mt-4 block h-0.5 w-full max-w-xl bg-gradient-to-r from-transparent via-lime-300 to-transparent" />
-    </div>
+      <span className="mx-auto mt-16 block h-0.5 w-full max-w-xl bg-gradient-to-r from-transparent via-lime-300 to-transparent" />
+    </section>
   );
 };
 
