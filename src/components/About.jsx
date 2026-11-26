@@ -3,9 +3,7 @@ import { useGSAP } from "@gsap/react";
 import { ScrollTrigger } from "gsap/all";
 import { useRef } from "react";
 
-import AnimatedTitle from "./AnimatedTitle";
 import PhoneReel from "./PhoneReel";
-import { useLanguage } from "../utils/i18n";
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -17,7 +15,6 @@ const REEL_VIDEOS = [
 ];
 
 const About = () => {
-  const { t } = useLanguage();
   const sectionRef = useRef(null);
 
   // The phone rises into place once as they come into view; nothing is pinned
@@ -31,18 +28,7 @@ const About = () => {
 
   return (
     <div id="about" ref={sectionRef} className="relative w-screen overflow-hidden">
-      <div className="relative mb-8 mt-36 flex flex-col items-center gap-5">
-        <p className="font-general text-sm font-semibold uppercase tracking-[0.2em] text-lime-300 md:text-base lg:text-lg xl:text-xl">
-          {t("about.eyebrow")}
-        </p>
-
-        <AnimatedTitle
-          title={t("about.title")}
-          containerClass="mt-5 !text-white text-center"
-        />
-      </div>
-
-      <div className="about-reel relative flex justify-center px-4 pb-12 pt-8 md:pt-12">
+      <div className="about-reel relative flex justify-center px-4 py-12 md:pt-16">
         {/* Soft brand glow behind the phone */}
         <span
           aria-hidden="true"
@@ -57,7 +43,6 @@ const About = () => {
         </div>
       </div>
 
-      {/* Divider before the next section */}
       <span className="mx-auto mb-12 mt-4 block h-0.5 w-full max-w-xl bg-gradient-to-r from-transparent via-lime-300 to-transparent" />
     </div>
   );

@@ -57,7 +57,7 @@ export const translations = {
     },
     locations: {
       eyebrow: "Where to find us",
-      title: "Find <b>u</b>s<br />in B<b>a</b>hrain",
+      title: "Find <b>u</b>s<br />in <span class=\"flag-bh\">B<b>a</b>hrain</span>",
       body: "RINS is available at all Alosra branches across Bahrain. Pick up your travel hygiene essentials at your nearest store.",
       button: "Find a branch",
       availableAt: "Available at",
@@ -215,7 +215,7 @@ export const translations = {
     },
     locations: {
       eyebrow: "أين تجدنا",
-      title: "تجدنا <br /> في البحرين",
+      title: "تجدنا <br /> في <span class=\"flag-bh\">البحرين</span>",
       body: "رنس متوفر في جميع فروع الأسرة في أنحاء البحرين. احصل على مستلزمات نظافة السفر من أقرب متجر إليك.",
       button: "ابحث عن فرع",
       availableAt: "متوفر لدى",

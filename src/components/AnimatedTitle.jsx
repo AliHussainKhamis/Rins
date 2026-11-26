@@ -41,7 +41,7 @@ const AnimatedTitle = ({ title, containerClass }) => {
           key={index}
           className="flex-center max-w-full flex-wrap gap-2 px-10 md:gap-3"
         >
-          {line.split(" ").map((word, idx) => (
+          {line.trim().split(/ +(?![^<]*>)/).map((word, idx) => (
             <span
               key={idx}
               className="animated-word"

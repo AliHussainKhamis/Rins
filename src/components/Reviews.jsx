@@ -207,7 +207,7 @@ const Reviews = ({ limit, className }) => {
   return (
     <section className={clsx("w-screen overflow-hidden py-24", className)}>
       <div className="mb-14 flex flex-col items-center gap-5 px-5">
-        <p className="font-general text-sm uppercase text-lime-300 md:text-[10px]">
+        <p className="font-general text-base font-semibold uppercase tracking-[0.2em] text-lime-300 md:text-lg lg:text-xl">
           {t("reviews.eyebrow")}
         </p>
 
